@@ -1,38 +1,38 @@
-# 📈 Kalkulator Regresji Liniowej i Nieliniowej
+# 📈 Linear & Nonlinear Regression Calculator
 
-**Projekt zaliczeniowy: Języki Skryptowe (Lato 2023/2024)** **Grupa:** 2  
+**Course Project: Scripting Languages (Summer 2023/2024)** **Group:** 2  
 
-Aplikacja desktopowa napisana w języku Python, służąca do wczytywania danych z arkuszy kalkulacyjnych, obliczania współczynników regresji (liniowej lub nieliniowej) oraz wizualizacji wyników na wykresach.
-
-
-
-## 🚀 Funkcjonalności
-
-* **Interfejs GUI:** Nowoczesny i przejrzysty interfejs zbudowany przy użyciu biblioteki `CustomTkinter`.
-* **Wczytywanie danych:** Obsługa plików Excel (`.xlsx`) z lokalnego dysku.
-* **Wybór modelu:** Możliwość wyboru między regresją liniową a nieliniową za pomocą *Radio Buttons*.
-* **Wizualizacja:**
-    * Generowanie wykresu w osobnym oknie.
-    * Niebieskie punkty: dane pomiarowe.
-    * Czerwona linia: dopasowany model regresji.
-    * Wyświetlanie obliczonych współczynników bezpośrednio na wykresie.
-* **Obsługa błędów:** Zabezpieczenie przed próbą obliczeń bez wybranego pliku (blok `try/except`).
-* **Elastyczność:** Możliwość zmiany typu regresji dla załadowanego pliku bez konieczności ponownego wczytywania danych.
-* **Automatyzacja:** Program automatycznie sortuje dane wejściowe przed wykonaniem obliczeń (wymóg biblioteki NumPy).
+A desktop application written in **Python**, designed to load data from spreadsheets, calculate regression coefficients (linear or nonlinear), and visualize the results on interactive charts.
 
 ---
 
-## 🛠️ Wymagania i Instalacja
+## 🚀 Key Features
 
-Projekt wymaga zainstalowanego interpretera Python oraz następujących bibliotek (zawartych w pliku `requirements.txt`):
+* **GUI Interface:** Modern and clean user interface built using the `CustomTkinter` library.
+* **Data Import:** Support for Excel files (`.xlsx`) from local storage.
+* **Model Selection:** Ability to switch between linear and nonlinear regression using *Radio Buttons*.
+* **Visualization:**
+    * Generates charts in a separate window.
+    * **Blue dots:** Measured data points.
+    * **Red line:** Fitted regression model.
+    * **Results:** Displays calculated coefficients directly on the chart.
+* **Error Handling:** Robust protection against calculation attempts without a selected file (using `try/except` blocks).
+* **Flexibility:** Allows changing the regression type for the currently loaded file without the need to reload the data.
+* **Automation:** The program automatically sorts input data before performing calculations (ensuring compatibility with NumPy algorithms).
+
+---
+
+## 🛠️ Requirements & Installation
+
+The project requires a Python interpreter and the following libraries (listed in `requirements.txt`):
 
 * `numpy`
 * `matplotlib`
 * `pandas`
-* `tkinter` (biblioteka standardowa)
+* `tkinter` (Standard library)
 * `customtkinter`
-* `openpyxl` (do obsługi Excela)
+* `openpyxl` (For Excel file handling)
 
-### Instalacja zależności:
+### Dependency Installation:
 ```bash
 pip install -r requirements.txt
