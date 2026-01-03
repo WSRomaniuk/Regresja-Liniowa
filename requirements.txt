@@ -1,0 +1,8 @@
+WYMAGANE ZAINSTALOWANE BIBLIOTEKI:
+
+numpy
+matplotlib.pyplot
+pandas
+tkinter
+customtkinter
+openpyxl
